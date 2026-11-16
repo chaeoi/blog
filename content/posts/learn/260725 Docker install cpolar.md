@@ -25,6 +25,7 @@ vi /opt/cpolar/cpolar.yml
 
 ```yaml
 client_dashboard_addr: 127.0.0.1:5025
+log: false
 tunnels:
   remoteDesktop:
     proto: tcp
