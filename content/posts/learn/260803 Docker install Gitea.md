@@ -18,15 +18,15 @@ showbreadcrumbs: true
 
 ```bash
 docker run -d \
-  --name gitea \
-  --restart always \
-  -e USER_UID=1000 \
-  -e USER_GID=1000 \
-  -p 5035:3000 \
-  -v /opt/gitea/data:/data \
-  -v /etc/timezone:/etc/timezone:ro \
-  -v /etc/localtime:/etc/localtime:ro \
-  docker.gitea.com/gitea:latest
+    --name gitea \
+    --restart always \
+    --network host \
+    -e USER_UID=1000 \
+    -e USER_GID=1000 \
+    -v /opt/gitea/data:/data \
+    -v /etc/timezone:/etc/timezone:ro \
+    -v /etc/localtime:/etc/localtime:ro \
+    docker.gitea.com/gitea:latest
 ```
 
 ## 首次配置
