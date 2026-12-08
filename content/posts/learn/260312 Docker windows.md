@@ -22,13 +22,13 @@ docker run -d \
   --device=/dev/net/tun \
   --cap-add NET_ADMIN \
   -p 5021:8006 \
-  -p 3389:3389/tcp \
-  -p 3389:3389/udp \
+  -p 6010:3389/tcp \
+  -p 6010:3389/udp \
   -v /opt/windows:/storage \
   -v /opt/windows/windows.iso:/boot.iso \
   -e MANUAL=Y \
   -e RAM_SIZE=4G \
-  -e CPU_CORES=24 \
+  -e CPU_CORES=8 \
   -e DISK_TYPE=nvme \
   -e DISK_SIZE=256G \
   dockurr/windows
@@ -55,7 +55,7 @@ docker run -d \
 虚拟机内存大小，默认是`4G`
 
 ```bash
--e CPU_CORES=24
+-e CPU_CORES=8
 ```
 
 虚拟机核心数，默认是`2`
@@ -94,11 +94,11 @@ docker run -d \
   --device=/dev/kvm \
   --device=/dev/net/tun \
   --cap-add NET_ADMIN \
-  -p 3389:3389/tcp \
-  -p 3389:3389/udp \
+  -p 6010:3389/tcp \
+  -p 6010:3389/udp \
   -v /opt/windows:/storage \
   -v /opt/windows/windows.iso:/boot.iso \
-  -e RAM_SIZE=4G \
+  -e RAM_SIZE=8G \
   -e CPU_CORES=24 \
   -e DISK_TYPE=nvme \
   -e DISK_SIZE=256G \

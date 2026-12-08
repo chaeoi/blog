@@ -23,8 +23,7 @@ docker run -d \
     -e PGID=$GID \
     -e IPV6_MODE=true \
     -e RPC_SECRET=E7t3vdHKLPyUa8a2 \
-    -e RPC_PORT=5006 \
-    -e LISTEN_PORT=5007 \
+    -e RPC_PORT=5017 \
     -v /opt/aria2/config:/config \
     -v /opt/aria2/downloads:/downloads \
     p3terx/aria2-pro

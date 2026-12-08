@@ -371,7 +371,7 @@ rpc-allow-origin-all=true
 rpc-listen-all=true
 
 # RPC 监听端口, 默认:6800
-rpc-listen-port=5006
+rpc-listen-port=5017
 
 # RPC 密钥
 rpc-secret=123456

@@ -36,7 +36,7 @@ docker run -d \
     --network host \
     -e PUID=1000 \
     -e PGID=1000 \
-    -e WEBUI_PORT=5060 \
+    -e WEBUI_PORT=5181 \
     -e TZ=Asia/Shanghai \
     -v /opt/qbittorrent/appdata:/config \
     -v /opt/qbittorrent/downloads:/downloads \
@@ -49,7 +49,7 @@ docker run -d \
     --network host \
     -e PUID=1000 \
     -e PGID=1000 \
-    -e WEBUI_PORT=5060 \
+    -e WEBUI_PORT=5181 \
     -e TZ=Asia/Shanghai \
     -v /opt/qbittorrent/appdata:/config \
     -v /opt/qbittorrent/downloads:/downloads \

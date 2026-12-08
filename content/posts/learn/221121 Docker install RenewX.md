@@ -25,7 +25,7 @@ vim /opt/renewx/deploy/Config.xml
 	<!--站点服务器基本配置-->
 	<Serivce>
 		<!--服务访问端口-->
-		<Port>5005</Port>
+		<Port>5115</Port>
 		<!--管理员密码(管理员登录路由/Admin/Login) 重要：首次启动前必须更改-->
 		<LoginPassword>159357</LoginPassword>
 		<!--是否启用内核多线程支持-->
