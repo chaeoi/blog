@@ -1,7 +1,7 @@
 ---
 title: "用Docker跑Windows虚拟机"
 date: 2026-03-12
-lastmod: 2026-07-26
+lastmod: 2026-12-11
 author: ["沧海"]
 tags: ["虚拟机"]
 description: "记录我用dockurr/windows拉起Windows虚拟机时常用的命令，以及111个环境变量的默认值和可选值。"
@@ -99,7 +99,7 @@ docker run -d \
   -v /opt/windows:/storage \
   -v /opt/windows/windows.iso:/boot.iso \
   -e RAM_SIZE=8G \
-  -e CPU_CORES=24 \
+  -e CPU_CORES=8 \
   -e DISK_TYPE=nvme \
   -e DISK_SIZE=256G \
   -e DISPLAY=none \
